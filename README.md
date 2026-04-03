@@ -238,6 +238,14 @@ Enable verbose logging with the `RUST_LOG` environment variable:
 sudo RUST_LOG=debug ./target/debug/booldock run ./rootfs /bin/sh
 ```
 
+## Documentation
+
+| Document | Description |
+|----------|-------------|
+| [Architecture](docs/architecture.md) | Crate layout, module dependency graph, data structures, container lifecycle state machine, data flow diagrams |
+| [User Guide](docs/guide.md) | Building, preparing a rootfs, all commands with examples, verbose logging, macOS degraded mode, troubleshooting |
+| [Internals Deep Dive](docs/internals.md) | How namespaces, clone(), the sync pipe, UID mapping, mount/pivot_root, cgroups, and execvp work at the syscall level — with diagrams and code walkthroughs |
+
 ## Further Reading
 
 - [Linux namespaces(7)](https://man7.org/linux/man-pages/man7/namespaces.7.html) — the kernel feature that makes containers possible
